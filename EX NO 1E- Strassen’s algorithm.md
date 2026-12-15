@@ -40,8 +40,8 @@ Then merge C11, C12, C21, C22 to get the final matrix C.
 ## Program:
 /*
 Program to implement Reverse a String
-Developed by: Rakshithaprakash kumar
-Register Number:  
+Developed by: Rakshitha P
+Register Number: 212223220083
 */
 ```
 
