@@ -26,7 +26,7 @@ If (m + n) is odd, skip (m + n)/2 elements, then take the next smallest element 
 ## Program:
 /*
 Program to implement Reverse a String
-Developed by: Rakshithaprakash kumar
+Developed by: Rakshitha P
 Register Number:  
 */
 ```
