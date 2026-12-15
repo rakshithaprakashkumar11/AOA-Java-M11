@@ -31,8 +31,8 @@ If true, increment count by 1.
 ## Program:
 /*
 Program to implement Reverse a String
-Developed by: rakshithaprakash kumar
-Register Number:  
+Developed by: Rakshitha P
+Register Number: 212223220083
 */
 
 ```
