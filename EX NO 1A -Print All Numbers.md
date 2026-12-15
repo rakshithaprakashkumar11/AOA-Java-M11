@@ -25,7 +25,7 @@ End loop and stop the program.
 
 ## Program:
 Program to implement Reverse a String
-## Developed by: rakshithaprakash kumar
+## Developed by: Rakshitha P
 ## Register Number:212223220083
 ```
 import java.util.*; 
